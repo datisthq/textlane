@@ -8,7 +8,7 @@ order: 1
 
 # Overview
 
-Textlane is a Rust-native replacement for [unified](https://unifiedjs.com): a pipeline that
+TextLane is a Rust-native replacement for [unified](https://unifiedjs.com): a pipeline that
 parses text into a syntax tree, runs plugins over it and serializes the result. The pipeline
 and its most expensive plugins run in Rust; existing JavaScript plugins can still take part,
 called only at the stage where they run.
@@ -36,7 +36,7 @@ retext and MDX test suites. Every implementation runs the same cases.
 
 ## Status
 
-Textlane is pre-release. In Rust, `Processor::new().with(plugin)` builds a typed pipeline;
+TextLane is pre-release. In Rust, `Processor::new().with(plugin)` builds a typed pipeline;
 the Node.js and Python packages drive `textlane::Pipeline`, which takes plugins by name with
 JSON options and follows unified's `use`, `data` and `freeze`. A binding adds its own
 functions as `{host: id}` descriptors: `start_process` and `start_run` pause before them with

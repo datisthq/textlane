@@ -8,7 +8,7 @@ order: 1
 
 # Overview
 
-Textlane is a Rust-native replacement for [unified](https://unifiedjs.com): a pipeline that
+TextLane is a Rust-native replacement for [unified](https://unifiedjs.com): a pipeline that
 parses text into a syntax tree, runs plugins over it and serializes the result. The pipeline
 and its most expensive plugins run in Rust; existing JavaScript plugins can still take part,
 called only at the stage where they run.
@@ -36,7 +36,7 @@ retext and MDX test suites. Every implementation, Python included, runs the same
 
 ## Status
 
-Textlane is pre-release. `textlane()` builds a processor over the native pipeline, and
+TextLane is pre-release. `textlane()` builds a processor over the native pipeline, and
 `textlane.md`, `textlane.html`, `textlane.mdx` and `textlane.nl` hold one function per
 plugin, its options typed as a `TypedDict` generated from the crate's option structs.
 

@@ -1,4 +1,4 @@
-"""Textlane: a Rust-native text processing pipeline, a unified replacement."""
+"""TextLane: a Rust-native text processing pipeline, a unified replacement."""
 
 from . import html, md, mdx, nl
 from ._host import HostFile, HostMessage

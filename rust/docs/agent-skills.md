@@ -8,7 +8,7 @@ order: 13
 
 # Agent Skills
 
-Textlane ships an [Agent Skill](https://agentskills.io/) that tells coding agents such as
+TextLane ships an [Agent Skill](https://agentskills.io/) that tells coding agents such as
 Claude Code, Cursor and Codex which package each language uses and what the API offers today.
 Once installed, your agent knows not to invent pipeline calls that are not shipped yet.
 

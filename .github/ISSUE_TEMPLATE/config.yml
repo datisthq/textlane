@@ -5,10 +5,10 @@ contact_links:
     about: Before opening a discussion, please check if the topic has already been discussed. Please vote on existing discussions to show your support.
   - name: 💡 Feature Request
     url: https://github.com/datisthq/textlane/discussions/new?category=ideas
-    about: Suggest an improvement you'd like to see added to Textlane
+    about: Suggest an improvement you'd like to see added to TextLane
   - name: 🚀 Implementation
     url: https://github.com/datisthq/textlane/discussions/new?category=show-and-tell
-    about: Share your Textlane related project with the community
+    about: Share your TextLane related project with the community
   - name: 💁 Question
     url: https://github.com/datisthq/textlane/discussions/new?category=q-a
-    about: Ask a question about Textlane
+    about: Ask a question about TextLane

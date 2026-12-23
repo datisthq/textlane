@@ -42,9 +42,9 @@ export function renderReport(report: Report) {
 <body>
 <main>
 <header>
-  <p class="eyebrow">Textlane benchmark</p>
+  <p class="eyebrow">TextLane benchmark</p>
   <h1>How fast does Markdown become HTML?</h1>
-  <p class="lede">Textlane from Rust, Node.js and Python against ${rivals} other Markdown
+  <p class="lede">TextLane from Rust, Node.js and Python against ${rivals} other Markdown
   libraries, each converting the same generated documents to HTML. Measured
   ${escapeHtml(report.measuredAt.slice(0, 10))} on ${escapeHtml(describeMachine(report.machine))}.</p>
 </header>
@@ -88,7 +88,7 @@ function renderGroup(group: Group) {
   return `<section>
   <h2>${escapeHtml(group.caseName)} · ${formatBytes(group.bytes)}</h2>
   <p class="caption">${escapeHtml(description)} · median of ${results[0]?.runs || 1} run(s) · shorter is better</p>
-  <div class="legend"><span><i class="swatch textlane"></i>Textlane</span><span><i class="swatch rival"></i>Other libraries</span></div>
+  <div class="legend"><span><i class="swatch textlane"></i>TextLane</span><span><i class="swatch rival"></i>Other libraries</span></div>
   <div class="charts">
     ${renderBars("Time per document", results, result => result.documentMs?.median, maxTime, formatTime)}
     ${renderBars("Peak memory", results, result => result.peakMemoryMb, maxMemory, formatMemory)}

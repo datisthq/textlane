@@ -1,7 +1,7 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://textlane.dev/conformance/test-schema.json",
-  "title": "Textlane conformance test file",
+  "title": "TextLane conformance test file",
   "description": "An array of groups. A group fixes the pipeline; each of its tests varies only the input and states the outcome. The layout follows JSON-Schema-Test-Suite.",
   "type": "array",
   "minItems": 1,

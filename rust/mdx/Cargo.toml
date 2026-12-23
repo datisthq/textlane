@@ -7,7 +7,7 @@ license.workspace = true
 authors.workspace = true
 repository.workspace = true
 homepage.workspace = true
-description = "Textlane's MDX compiler: hast into JavaScript, with the MDX transforms and code generation"
+description = "TextLane's MDX compiler: hast into JavaScript, with the MDX transforms and code generation"
 keywords = ["mdx", "javascript", "ast", "textlane"]
 categories = ["text-processing", "parser-implementations"]
 

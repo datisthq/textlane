@@ -1,4 +1,4 @@
-//! Textlane's core: the unist conventions and the mdast, hast and nlcst nodes built on them, the
+//! TextLane's core: the unist conventions and the mdast, hast and nlcst nodes built on them, the
 //! file a pipeline reads and reports diagnostics against, and the plugin contract every crate
 //! shares.
 

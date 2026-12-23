@@ -1,6 +1,6 @@
 # textlane
 
-Textlane is a Rust-native text processing pipeline: a replacement for unified whose plugins run natively, with existing JavaScript plugins still able to join a pipeline. It is one cargo workspace in `rust/`, shipped three ways: crates.io (`cargo add textlane`), npm (`textlane` in `typescript/`, a loader plus one prebuilt napi addon per platform) and PyPI (`textlane` in `python/`, PyO3 wheels built by maturin), all at one version. The repo root holds the tooling shared across them and textlane's own docs site, written in Markdown under `python/docs/`, `typescript/docs/` and `rust/docs/` and built with livemark.
+TextLane is a Rust-native text processing pipeline: a replacement for unified whose plugins run natively, with existing JavaScript plugins still able to join a pipeline. It is one cargo workspace in `rust/`, shipped three ways: crates.io (`cargo add textlane`), npm (`textlane` in `typescript/`, a loader plus one prebuilt napi addon per platform) and PyPI (`textlane` in `python/`, PyO3 wheels built by maturin), all at one version. The repo root holds the tooling shared across them and textlane's own docs site, written in Markdown under `python/docs/`, `typescript/docs/` and `rust/docs/` and built with livemark.
 
 ## Terminology
 

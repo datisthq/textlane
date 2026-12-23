@@ -85,7 +85,7 @@ function Hero() {
             </span>
           </h1>
           <p className="mt-6 max-w-[52ch] text-lg leading-relaxed text-muted-foreground md:text-xl">
-            Textlane parses Markdown, HTML and natural language into syntax trees,
+            TextLane parses Markdown, HTML and natural language into syntax trees,
             transforms them with plugins and writes them back out. One native Rust core
             does the work, with the same API in every language.
           </p>
@@ -1164,7 +1164,7 @@ function FinalCta() {
         <Reveal>
           <h2 className="text-3xl md:text-4xl font-bold tracking-tight">Get started</h2>
           <p className="mt-6 text-lg text-muted-foreground">
-            Textlane is in technical preview: the crate and its plugins are here, the
+            TextLane is in technical preview: the crate and its plugins are here, the
             Node.js and Python pipeline API is on its way.
           </p>
           <InstallCard className="mt-8 inline-grid" />

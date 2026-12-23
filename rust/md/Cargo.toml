@@ -7,7 +7,7 @@ license.workspace = true
 authors.workspace = true
 repository.workspace = true
 homepage.workspace = true
-description = "Textlane's Markdown plugins: parsing, extensions, transforms, serializing and the bridge to HTML"
+description = "TextLane's Markdown plugins: parsing, extensions, transforms, serializing and the bridge to HTML"
 keywords = ["markdown", "ast", "textlane"]
 categories = ["text-processing", "parser-implementations"]
 

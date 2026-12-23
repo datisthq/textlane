@@ -1,4 +1,4 @@
-//! Textlane's HTML plugins: parsing, hast transforms, sanitizing and serializing.
+//! TextLane's HTML plugins: parsing, hast transforms, sanitizing and serializing.
 
 mod models {
     #[cfg(feature = "highlight")]

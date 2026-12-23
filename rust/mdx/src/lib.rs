@@ -1,4 +1,4 @@
-//! Textlane's MDX compiler: hast into a JS tree read through oxc, the MDX transforms and
+//! TextLane's MDX compiler: hast into a JS tree read through oxc, the MDX transforms and
 //! code generation as astring prints it.
 
 mod models {

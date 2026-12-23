@@ -1,6 +1,6 @@
-# Textlane
+# TextLane
 
-Textlane is a Rust-native text processing pipeline: a replacement for unified whose plugins
+TextLane is a Rust-native text processing pipeline: a replacement for unified whose plugins
 run natively, while existing JavaScript plugins can still join the same pipeline. One Rust
 crate ships to crates.io, npm and PyPI at one version.
 

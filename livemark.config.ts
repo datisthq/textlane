@@ -11,7 +11,7 @@ export default defineConfig({
       },
     ],
   },
-  title: "Textlane",
+  title: "TextLane",
   description: "Fast text processing",
   logo: "/logo.svg",
   favicon: "/logo.png",

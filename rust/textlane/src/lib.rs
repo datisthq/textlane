@@ -1,4 +1,4 @@
-//! Textlane is a Rust-native text processing pipeline: a unified replacement whose plugins
+//! TextLane is a Rust-native text processing pipeline: a unified replacement whose plugins
 //! run natively, with Node.js and Python bindings over the same crate.
 
 mod models {

@@ -1,4 +1,4 @@
-# Textlane packages and conformance suite
+# TextLane packages and conformance suite
 
 Design for the package layout of textlane and the language-neutral conformance suite every
 implementation is built against. Plugin behaviour (parsers, transforms) is out of scope here:
@@ -6,7 +6,7 @@ this fixes the structure everything else lands in.
 
 ## Intent
 
-Textlane replaces unified: the pipeline and its most important plugins run natively in Rust,
+TextLane replaces unified: the pipeline and its most important plugins run natively in Rust,
 existing JavaScript plugins still join a pipeline, and the same crate ships to crates.io, npm
 and PyPI. The first consumer is livemark, which today runs unified through `compileMDX` with
 remark-gfm, gemoji, definition lists, math, directives, ~22 local `remark-*` plugins and
@@ -23,7 +23,7 @@ implementation keeps its own unit tests for internals.
 - One package per registry (`textlane` on crates.io, npm and PyPI), with a subpath per domain
 - A conformance suite whose format, layout and runners exist before the first plugin does,
   seeded from the upstream tests catalogued below
-- Textlane's own parser: markdown-rs is a behavioural reference and a test source, never a
+- TextLane's own parser: markdown-rs is a behavioural reference and a test source, never a
   dependency
 
 ## Non-goals

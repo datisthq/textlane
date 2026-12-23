@@ -8,7 +8,7 @@ order: 12
 
 # Errors
 
-Textlane raises `textlane.TextlaneError`, whose `code` names what went wrong, so a caller can
+TextLane raises `textlane.TextlaneError`, whose `code` names what went wrong, so a caller can
 tell the cases apart without reading the message:
 
 ```python

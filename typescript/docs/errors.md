@@ -8,7 +8,7 @@ order: 12
 
 # Errors
 
-Textlane throws an `Error` whose `code` names what went wrong, so a caller can tell the
+TextLane throws an `Error` whose `code` names what went wrong, so a caller can tell the
 cases apart without reading the message:
 
 ```js

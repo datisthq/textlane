@@ -5,7 +5,7 @@ export function Banner() {
     <div className="bg-banner text-banner-foreground">
       <div className="mx-auto flex max-w-6xl items-center justify-center gap-2 px-4 py-2 text-center font-mono text-xs tracking-wide sm:px-6">
         <span className="min-w-0 truncate">
-          <span className="hidden sm:inline">Textlane is in technical preview</span>
+          <span className="hidden sm:inline">TextLane is in technical preview</span>
           <span className="sm:hidden">Technical preview</span>
         </span>
         <span aria-hidden className="opacity-60">

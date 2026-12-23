@@ -3,9 +3,9 @@ name: textlane-usage
 description: Use when installing textlane or calling it from Rust, Node.js or Python — which package each language uses, how to build a pipeline of native plugins, the processor API and what it does not offer yet.
 ---
 
-# Textlane Usage
+# TextLane Usage
 
-Textlane is a Rust-native text processing pipeline: a replacement for unified whose plugins run
+TextLane is a Rust-native text processing pipeline: a replacement for unified whose plugins run
 natively, with Node.js and Python bindings over the same crate. It is pre-release.
 
 ## When to use this skill

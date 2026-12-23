@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: "If you use this software, please cite it as below."
 type: software
-title: Textlane
+title: TextLane
 abstract: Rust-native text processing pipeline — a unified replacement with native and JavaScript plugins, shipped to Rust, Node.js and Python.
 authors:
   - family-names: Karev

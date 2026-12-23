@@ -1,4 +1,4 @@
-//! Textlane's Markdown plugins: parsing, syntax extensions, mdast transforms, serializing and
+//! TextLane's Markdown plugins: parsing, syntax extensions, mdast transforms, serializing and
 //! the bridge to HTML.
 
 mod plugin;

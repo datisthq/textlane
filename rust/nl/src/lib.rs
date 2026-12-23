@@ -1,4 +1,4 @@
-//! Textlane's natural-language plugins: parsing natural language into paragraphs, sentences and words,
+//! TextLane's natural-language plugins: parsing natural language into paragraphs, sentences and words,
 //! serializing it, and the checks that read it.
 
 mod helpers {

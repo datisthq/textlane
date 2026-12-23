@@ -7,7 +7,7 @@ license.workspace = true
 authors.workspace = true
 repository.workspace = true
 homepage.workspace = true
-description = "Textlane's natural-language plugins: natural-language parsing, serializing and writing checks"
+description = "TextLane's natural-language plugins: natural-language parsing, serializing and writing checks"
 keywords = ["nl", "ast", "textlane"]
 categories = ["text-processing", "parser-implementations"]
 
